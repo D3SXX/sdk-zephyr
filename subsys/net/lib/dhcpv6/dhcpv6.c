@@ -2049,6 +2049,7 @@ static int dhcpv6_handle_reply(struct net_if *iface, struct net_pkt *pkt,
 	    iface->config.dhcpv6.state != NET_DHCPV6_CONFIRMING &&
 	    iface->config.dhcpv6.state != NET_DHCPV6_RENEWING &&
 	    iface->config.dhcpv6.state != NET_DHCPV6_REBINDING &&
+	    iface->config.dhcpv6.state != NET_DHCPV6_INFO_REQUESTING) {
 		return -EINVAL;
 	}
 
